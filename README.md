@@ -1,4 +1,4 @@
-# 👋 Hola, soy Johan Sebastián Marín Rojas
+# Johan Sebastián Marín Rojas
 
 Desarrollador **Backend** con enfoque en **Spring Boot** y **Node.js**, interesado en el desarrollo de APIs REST, buenas prácticas de arquitectura y lógica de negocio.
 
