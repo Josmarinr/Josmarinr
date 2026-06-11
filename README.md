@@ -4,7 +4,7 @@ Desarrollador **Backend** con enfoque en **Spring Boot** y **Node.js**, interesa
 
 ---
 
-## 💻 Tecnologías
+## Tecnologías
 - **Lenguajes:** Java, JavaScript
 - **Backend:** Spring Boot, Node.js, Express
 - **Bases de datos:** PostgreSQL, MongoDB
@@ -14,7 +14,7 @@ Desarrollador **Backend** con enfoque en **Spring Boot** y **Node.js**, interesa
 
 ---
 
-## 🚀 Proyectos Destacados
+## Proyectos Destacados
 - **Sistema de Gestión de Pedidos**  
   API REST con Spring Boot, JWT, roles de usuario y control de stock.
 
@@ -23,6 +23,6 @@ Desarrollador **Backend** con enfoque en **Spring Boot** y **Node.js**, interesa
 
 ---
 
-## 📫 Contacto
+## Contacto
 - Email: josmarinr@gmail.com
 - LinkedIn: https://www.linkedin.com/in/Josmarinr
